@@ -1,0 +1,8 @@
+services:
+  database-mysql:
+    image: mysql:latest
+    env_file:
+      - .env.mysql
+    restart: on-failure
+    ports:
+      - '5555:3306'
